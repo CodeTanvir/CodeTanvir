@@ -1,108 +1,83 @@
 # Tanvir Hossain
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=E05252&center=true&vCenter=true&width=550&lines=Computer+Science+Student;Learning+by+Building;Exploring+Linux+%26+Computer+Systems;Practicing+Data+Structures+%26+Algorithms](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=22\&duration=3000\&pause=1000\&color=E05252\&center=true\&vCenter=true\&width=550\&lines=Computer+Science+Student;Learning+by+Building;Exploring+Linux+%26+Computer+Systems;Practicing+Data+Structures+%26+Algorithms)" alt="Typing introduction" />
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=E05252&center=true&vCenter=true&width=550&lines=Computer+Science+Student;Learning+JavaScript;Exploring+Linux+%26+Computer+Systems;Understanding+How+Things+Work;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=22\&duration=3000\&pause=1000\&color=E05252\&center=true\&vCenter=true\&width=550\&lines=Computer+Science+Student;Learning+JavaScript;Exploring+Linux+%26+Computer+Systems;Understanding+How+Things+Work;Always+Learning+Something+New)" alt="Typing introduction" />
 \</p>
 
 \<p align="center">
-&#x20; \<a href="[https://github.com/CodeTanvir](https://github.com/CodeTanvir)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-CodeTanvir-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-CodeTanvir-181717?style=flat-square\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/tanvirhossainweb/](https://www.linkedin.com/in/tanvirhossainweb/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:info.tanvirx\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-E05252?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-E05252?style=flat-square\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
+&#x20; \<a href="[https://github.com/CodeTanvir](https://github.com/CodeTanvir)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github)" />\</a>
+&#x20; \<a href="[https://www.linkedin.com/in/tanvirhossainweb/](https://www.linkedin.com/in/tanvirhossainweb/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)" />\</a>
+&#x20; \<a href="mailto\:info.tanvirx\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-E05252?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-E05252?style=flat-square\&logo=gmail\&logoColor=white)" />\</a>
 \</p>
 
 ---
 
-### About
+### About me
 
 I'm a Computer Science student currently studying in China.
 
-I'm interested in understanding how computers work, from the operating system and networking layers to the software we use every day.
+I enjoy exploring how technology works, especially the things happening behind the scenes. I'm interested in computer systems, networking, operating systems, and the fundamentals of programming.
 
-I spend my time learning programming, solving problems, experimenting with Linux, and working on small projects. I'm still figuring out which areas of computer science I want to go deeper into, but systems and problem-solving have my attention right now.
+Currently, I'm spending time improving my problem-solving skills with JavaScript and getting more comfortable with Linux.
 
-### Areas of interest
+I don't claim to know everything. There's a lot I still want to learn, and that's what keeps me interested.
 
-- **Computer Systems** — Operating Systems, Linux and Computer Architecture.
-- **Networking** — Understanding how computers communicate.
-- **Problem Solving** — Data Structures and Algorithms with JavaScript.
-- **Machine Learning** — Building a foundation in ML.
-- **Software Development** — Learning through practical projects.
+### Things I'm interested in
 
-### Languages & tools I've worked with
+- Computer Networking
+- Operating Systems & Linux
+- Computer Organization & Architecture
+- Data Structures & Algorithms
+- Machine Learning
+- Software Engineering
+
+### Technologies I've explored
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,python,kotlin,java,linux,git,github,vscode,mysql](https://skillicons.dev/icons?i=js,python,kotlin,java,linux,git,github,vscode,mysql)" alt="Technologies and tools" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,python,java,kotlin,linux,bash,git,github,vscode,mysql](https://skillicons.dev/icons?i=js,python,java,kotlin,linux,bash,git,github,vscode,mysql)" alt="Technologies" />
 \</p>
 
-*These represent technologies I've explored or used in projects, not a claim of professional proficiency.*
-
----
-
-### A project I'm learning through
-
-**ExploreChina — China Travel Discovery App**
-
-A personal Android project built around discovering places and planning trips across China.
-
-Working on this project gave me an opportunity to explore Android development concepts and experiment with different libraries and APIs.
-
-Some things I've experimented with:
-
-- Destination discovery and local image assets.
-- Maps, location markers and walking routes.
-- Trip planning and weather information.
-- Saving destinations and managing itineraries.
-- Local database storage and API integration.
-
-\<sub>Technologies explored: Kotlin, Jetpack Compose, Room, Firebase, Retrofit, Hilt and MapLibre.\</sub>
-
-[Browse my GitHub repositories →](https://github.com/CodeTanvir?tab=repositories)
+*Just a snapshot of technologies I've explored, not a list of proficiency claims.*
 
 ---
 
 ### Currently learning
 
-I'm working on strengthening my fundamentals rather than rushing through technologies.
-
 ```text
-JavaScript       → Data Structures & Algorithms
-Linux            → Command line and system fundamentals
-Computer Networks → Networking concepts
-Operating Systems → Processes, memory and scheduling
-Machine Learning → Foundations and core concepts
+JavaScript         → Data Structures & Algorithms
+Linux              → Command line and system fundamentals
+Computer Networks  → How networks communicate
+Operating Systems  → Processes and memory management
+Machine Learning   → Core concepts and fundamentals
 ```
 
----
+### GitHub activity
 
-### GitHub
-
-\<p align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=CodeTanvir&show_icons=true&hide_border=true&bg_color=00000000&title_color=E05252&text_color=999999&icon_color=E05252](https://github-readme-stats.vercel.app/api?username=CodeTanvir\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=E05252\&text_color=999999\&icon_color=E05252)" alt="GitHub stats" />   \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=CodeTanvir&layout=compact&hide_border=true&bg_color=00000000&title_color=E05252&text_color=999999](https://github-readme-stats.vercel.app/api/top-langs/?username=CodeTanvir\&layout=compact\&hide_border=true\&bg_color=00000000\&title_color=E05252\&text_color=999999)" alt="Most used languages" /> \</p>
+\<p align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=CodeTanvir&show_icons=true&hide_border=true&bg_color=00000000&title_color=E05252&text_color=999999&icon_color=E05252](https://github-readme-stats.vercel.app/api?username=CodeTanvir\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=E05252\&text_color=999999\&icon_color=E05252)" alt="GitHub statistics" />   \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=CodeTanvir&layout=compact&hide_border=true&bg_color=00000000&title_color=E05252&text_color=999999](https://github-readme-stats.vercel.app/api/top-langs/?username=CodeTanvir\&layout=compact\&hide_border=true\&bg_color=00000000\&title_color=E05252\&text_color=999999)" alt="Most used languages" /> \</p>
 
 ---
 
 ### Coding profiles
 
 \<p>
-&#x20; \<a href="[https://leetcode.com/u/codetanvir](https://leetcode.com/u/codetanvir)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square\&logo=leetcode\&logoColor=black)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.hackerrank.com/profile/info_tanvirx](https://www.hackerrank.com/profile/info_tanvirx)">
-&#x20;   \<img src="[https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat-square&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat-square\&logo=hackerrank\&logoColor=white)" />
-&#x20; \</a>
+&#x20; \<a href="[https://leetcode.com/u/codetanvir](https://leetcode.com/u/codetanvir)">\<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square\&logo=leetcode\&logoColor=black)" />\</a>
+&#x20; \<a href="[https://www.hackerrank.com/profile/info_tanvirx](https://www.hackerrank.com/profile/info_tanvirx)">\<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square\&logo=hackerrank\&logoColor=white)" />\</a>
 \</p>
 
-### Elsewhere
+### Connect
 
-\<p>   \<a href="[https://www.linkedin.com/in/tanvirhossainweb/](https://www.linkedin.com/in/tanvirhossainweb/)">LinkedIn\</a> ·   \<a href="[https://github.com/CodeTanvir](https://github.com/CodeTanvir)">GitHub\</a> ·   \<a href="mailto\:info.tanvirx\@gmail.com">Email\</a> \</p>
+\<p>
+&#x20; \<a href="[https://www.linkedin.com/in/tanvirhossainweb/](https://www.linkedin.com/in/tanvirhossainweb/)">LinkedIn\</a> ·
+&#x20; \<a href="[https://github.com/CodeTanvir](https://github.com/CodeTanvir)">GitHub\</a> ·
+&#x20; \<a href="[https://leetcode.com/u/codetanvir](https://leetcode.com/u/codetanvir)">LeetCode\</a> ·
+&#x20; \<a href="[https://www.hackerrank.com/profile/info_tanvirx](https://www.hackerrank.com/profile/info_tanvirx)">HackerRank\</a>
+\</p>
+
+**Email:** [info.tanvirx@gmail.com](mailto\:info.tanvirx@gmail.com)
 
 ---
 
 \<p align="center">
-&#x20; \<i>Still learning. Still curious. One step at a time.\</i>
+&#x20; \<i>Curious about how things work. Learning one step at a time.\</i>
 \</p>
+
