@@ -1,69 +1,100 @@
 
-<!-- Header -->
+<!-- ================= HEADER ================= -->
+
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:7F1D1D&height=150&section=header&text=Tanvir%20Hossain&fontSize=42&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,35:21164A,70:70204F,100:FF1744&height=230&section=header&text=TANVIR%20HOSSAIN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPMENT%20%7C%20COMPUTER%20SCIENCE&descSize=14&descAlignY=58&animation=fadeIn"
     width="100%"
     alt="Tanvir Hossain"
   />
 </p>
 
-<h3 align="center">Computer Science Student | Software Development | Problem Solving</h3>
+<p align="center">
+  <samp>Building, learning, and understanding technology.</samp>
+</p>
+
+<!-- ================= SOCIAL CONNECTIONS ================= -->
+
+## Connect
 
 <p align="center">
-  <a href="https://github.com/CodeTanvir">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/tanvirhossainweb/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/codetanvir">LeetCode</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:info.tanvirx@gmail.com">Email</a>
+  <a href="https://github.com/CodeTanvir">
+    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/tanvirhossainweb/">
+    <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+  </a>
+  <a href="https://leetcode.com/u/codetanvir">
+    <img src="https://img.shields.io/badge/LeetCode-111827?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/info_tanvirx">
+    <img src="https://img.shields.io/badge/HackerRank-111827?style=for-the-badge&logo=hackerrank&logoColor=2EC866" alt="HackerRank"/>
+  </a>
+  <a href="mailto:info.tanvirx@gmail.com">
+    <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="#wechat">
+    <img src="https://img.shields.io/badge/WeChat-111827?style=for-the-badge&logo=wechat&logoColor=07C160" alt="WeChat"/>
+  </a>
 </p>
 
 ---
 
-## About
+## About Me
 
-I'm a third-year Computer Science student with an interest in software development and the fundamentals of computing.
+I'm a third-year Computer Science student interested in software development, problem-solving, and the fundamentals of computing.
 
-I enjoy learning how software works, building practical projects, and exploring different areas of computer science. Currently, I'm focused on improving my programming skills and strengthening my understanding of core technologies.
+I enjoy exploring technologies, understanding how systems work, and improving my programming skills through practical work.
 
 - Studying Computer Science
 - Practising Data Structures and Algorithms with JavaScript
-- Exploring full-stack web development
-- Interested in Linux, Networking, Operating Systems, and Computer Architecture
+- Exploring frontend and backend development
+- Interested in Linux, networking, and computer systems
 - Learning Machine Learning fundamentals
 
-## Technologies & Tools
+## Tech Stack
 
-The following are technologies I've worked with or am currently exploring.
-
-**Programming Languages**
+**Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,python,java" alt="JavaScript, Python, Java" />
+  <img src="https://skillicons.dev/icons?i=js,python,java" alt="JavaScript, Python, Java"/>
 </p>
 
-**Frontend Development**
+**Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,redux" alt="HTML, CSS, React, Tailwind CSS, Redux" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,redux" alt="HTML, CSS, React, Tailwind CSS, Redux"/>
 </p>
 
 **Backend & Database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase" alt="Node.js, Express.js, MongoDB, MySQL, Supabase" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase" alt="Node.js, Express.js, MongoDB, MySQL, Supabase"/>
 </p>
 
-**Development Tools & Platforms**
+**Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,bash,vscode,npm,yarn,vercel" alt="Git, GitHub, Linux, Bash, VS Code, npm, Yarn, Vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,bash,vscode,npm,yarn,vercel" alt="Git, GitHub, Linux, Bash, VS Code, npm, Yarn, Vercel"/>
 </p>
+
+## Current Focus
+
+| Area | Focus |
+|---|---|
+| Programming | JavaScript, Python, Java |
+| Problem Solving | Data Structures & Algorithms |
+| Web Development | React, Node.js, Express.js |
+| Computer Science | OS, Networking, Computer Architecture |
+| Systems | Linux and command-line tools |
+| Exploring | Machine Learning fundamentals |
 
 ## Areas of Interest
 
+- Software Engineering
 - Data Structures & Algorithms
 - Operating Systems
 - Computer Networks
@@ -71,43 +102,29 @@ The following are technologies I've worked with or am currently exploring.
 - Linux and Open Source
 - Machine Learning
 
-## Problem Solving
+---
 
-I use coding platforms to practise programming, improve problem-solving skills, and become more comfortable with algorithmic thinking.
-
-<p>
-  <a href="https://leetcode.com/u/codetanvir">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/info_tanvirx">
-    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat&logo=hackerrank&logoColor=white" alt="HackerRank Profile" />
-  </a>
-</p>
-
-## Find Me Online
-
-| Platform | Link |
-|---|---|
-| GitHub | [@CodeTanvir](https://github.com/CodeTanvir) |
-| LinkedIn | [Tanvir Hossain](https://www.linkedin.com/in/tanvirhossainweb/) |
-| LeetCode | [codetanvir](https://leetcode.com/u/codetanvir) |
-| HackerRank | [info_tanvirx](https://www.hackerrank.com/profile/info_tanvirx) |
-| Email | [info.tanvirx@gmail.com](mailto:info.tanvirx@gmail.com) |
-
-## Connect on WeChat
+## WeChat
 
 <p align="center">
-  <img src="./wechat-qr.png" width="170" alt="Tanvir's WeChat QR Code" />
+  Connect with me on WeChat.
 </p>
 
-<p align="center">
-  Scan the QR code to connect with me on WeChat.
-</p>
+<details>
+  <summary><b>＋ View WeChat QR Code</b></summary>
+  <br/>
+  <p align="center">
+    <img src="./wechat-qr.png" width="190" alt="Tanvir's WeChat QR Code"/>
+  </p>
+  <p align="center">
+    Scan to connect.
+  </p>
+</details>
 
 ---
 
 <p align="center">
-  <sub>Always learning. Always building. Always improving.</sub>
+  <sub>Designed with curiosity. Driven by continuous learning.</sub>
 </p>
 
 
