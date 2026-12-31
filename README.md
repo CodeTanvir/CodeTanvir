@@ -1,167 +1,107 @@
-
-<!-- 
-  GITHUB PROFILE README
-  Replace CodeTanvir only if your username changes.
--->
-
 <div align="center">
 
-<!-- WEATHER-REACTIVE ANIMATED BANNER -->
-<img
-  src="assets/weather-scene.gif"
-  width="100%"
-  alt="Weather-reactive animated background"
-/>
+<img src="assets/weather-scene.gif" width="100%" alt="Animated atmospheric scene that changes with the weather in Nanjing"/>
 
 <br/>
 
-# Hi, I'm Tanvir 👋
-
-### Computer Science Student | Curious Learner | Problem Solver
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=30&duration=3200&pause=900&color=F15B68&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Tanvir+%F0%9F%91%8B;Computer+Science+Student;Curious+about+how+technology+works" alt="Typing introduction"/>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=CodeTanvir&style=flat-square&color=8B0000" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/CodeTanvir?style=flat-square&color=8B0000&label=Followers" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/CodeTanvir?style=flat-square&color=8B0000&label=Total%20Stars" alt="Stars"/>
+  <samp>COMPUTER SCIENCE STUDENT&nbsp; · &nbsp;CHINA&nbsp; · &nbsp;ALWAYS LEARNING</samp>
 </p>
+
+<a href="https://github.com/CodeTanvir"><img src="https://img.shields.io/badge/GitHub-CodeTanvir-171923?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://leetcode.com/u/codetanvir"><img src="https://img.shields.io/badge/LeetCode-Practice-F2A541?style=for-the-badge&logo=leetcode&logoColor=171923" alt="LeetCode"/></a>
+<a href="https://www.linkedin.com/in/tanvirhossainweb/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2867B2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 </div>
 
 ---
 
-## About Me
-
-I'm a third-year Computer Science student currently studying in China.
-
-I enjoy understanding how technology works beneath the surface — from operating systems and computer networks to algorithms and machine learning.
-
-Rather than rushing to learn everything, I prefer building a strong foundation, experimenting with concepts, and improving through consistent practice.
-
-- 🎓 Computer Science student
-- 🌏 Currently studying in China
-- 💻 Practising Data Structures & Algorithms with JavaScript
-- 🐧 Exploring Linux and system fundamentals
-- 🧠 Interested in Networking, Operating Systems and Machine Learning
-- 📚 Always learning something new
-
----
-
-## What I'm Learning
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="58%" valign="top">
 
-### 💻 Programming & DSA
+### `01` — A little about me
 
-- JavaScript fundamentals
-- Data Structures
-- Algorithms
-- Problem solving
-- Writing cleaner code
+I'm a third-year Computer Science student studying in China. I'm interested in understanding what happens behind the screen — how software, operating systems and networks work together.
 
-</td>
-<td width="50%" valign="top">
+I learn by exploring fundamentals, writing code, solving problems and being curious about the details.
 
-### 🖥️ Computer Systems
-
-- Linux
-- Operating Systems
-- Computer Networks
-- Computer Architecture
-- Command-line tools
+- Currently practising **Data Structures & Algorithms** with JavaScript
+- Exploring **Linux**, networking and operating systems
+- Building foundations in **machine learning**
+- Interested in the connection between software and computer systems
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="42%" valign="top">
 
-### 🤖 Machine Learning
+### `02` — Current focus
 
-- ML fundamentals
-- Understanding core concepts
-- Exploring practical applications
+| Area | Exploring |
+|:--|:--|
+| `<>` | JavaScript · DSA |
+| `⌘` | Linux · Bash |
+| `↔` | Computer Networks |
+| `▣` | Operating Systems |
+| `✳` | ML fundamentals |
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
-### 🛠️ Development Tools
-
-- Git & GitHub
-- VS Code
-- Node.js
-- Linux terminal
-- MySQL
+<img src="https://komarev.com/ghpvc/?username=CodeTanvir&style=flat&color=8B2635&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </td>
 </tr>
 </table>
 
----
-
-## Technologies & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,java,kotlin,nodejs,linux,bash,git,github,vscode,mysql&perline=6" alt="Technologies and tools"/>
-</p>
-
-<p align="center">
-  <sub>Technologies I've explored or used — not a claim of professional proficiency.</sub>
-</p>
-
----
-
-## GitHub Activity
+## `03` — Tools I've explored
 
 <div align="center">
 
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=CodeTanvir&bg_color=0d1117&color=ffffff&line=8B0000&point=ffcc66&area=true&hide_border=true"
-  width="100%"
-  alt="GitHub contribution activity graph"
-/>
+<img src="https://skillicons.dev/icons?i=js,python,java,kotlin,nodejs,linux,bash,git,github,vscode,mysql&theme=dark&perline=6" alt="Technology icons"/>
+
+<sub>These are technologies I've explored or used, not a claim of professional proficiency.</sub>
 
 </div>
 
-### Contribution Snake
+## `04` — GitHub, lately
 
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/CodeTanvir/CodeTanvir/output/github-contribution-grid-snake-dark.svg"
-  width="100%"
-  alt="GitHub contribution snake animation"
-/>
+<img src="https://github-readme-stats.vercel.app/api?username=CodeTanvir&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F16B75&icon_color=F16B75&text_color=C9D1D9&rank_icon=github" height="165" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeTanvir&layout=compact&hide_border=true&bg_color=0D1117&title_color=F16B75&text_color=C9D1D9" height="165" alt="Most used languages"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=CodeTanvir&bg_color=0D1117&color=C9D1D9&line=F16B75&point=F7C66A&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
+
+</div>
+
+## `05` — Contribution trail
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/CodeTanvir/CodeTanvir/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
 
 </div>
 
 ---
 
-## Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/tanvirhossainweb/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://leetcode.com/u/codetanvir">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  <a href="https://www.hackerrank.com/profile/info_tanvirx">
-    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
-  </a>
-  <a href="mailto:info.tanvirx@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
----
-
 <div align="center">
 
-### "Small steps every day lead to meaningful progress."
+### Find me elsewhere
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B0000&height=100&section=footer" width="100%" alt="Footer decoration"/>
+<a href="https://www.linkedin.com/in/tanvirhossainweb/"><img src="https://img.shields.io/badge/LinkedIn-2867B2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/codetanvir"><img src="https://img.shields.io/badge/LeetCode-F2A541?style=for-the-badge&logo=leetcode&logoColor=171923" alt="LeetCode"/></a>
+<a href="https://www.hackerrank.com/profile/info_tanvirx"><img src="https://img.shields.io/badge/HackerRank-218B55?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
+<a href="mailto:info.tanvirx@gmail.com"><img src="https://img.shields.io/badge/Email-BB4654?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<sub><i>“Stay curious. Understand the fundamentals. Keep building.”</i></sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:8B2635,100:171923" width="100%" alt="Crimson footer wave"/>
 
 </div>
-
-
